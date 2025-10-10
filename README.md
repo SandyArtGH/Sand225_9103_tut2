@@ -3,8 +3,8 @@
 **Quiz 8**
 
 Art work [link text] https://www.flong.com/archive/projects/tables/index.html
-[An image of the artwork](with user interaction.png)
-[An image of the interaction](Free form creature when there is no user interactation .png)
+![An image of the artwork](with_user_interaction.png)
+![An image of the interaction](no_user_interaction.png)
 
 1. Interactive Bar Table (2004) by Golan Levin and Zachary Lieberman uses dynamic, colorful digital organisms that respond to human touch on interactive surfaces. I am inspired by how simple shapes which depicts digital aquatic creatures in the terrarium exhibit naturalistic, playful behavior through real-time interaction. This helps creating a sense of social connection among users. This technique of reactive digital agents that move and cluster as user interacts with the screen is beneficial for my project as it is similar to the on-click/touch event. It combines visually engaging imagery with intuitive, tactile interactivity, fostering user participation and a shared communicative experience.
 
