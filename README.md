@@ -1,35 +1,17 @@
 # Sand225_9103_tut2
 
-My first repository for IDEA9103
+**Quiz 8**
 
-# Heading 1
-## Heading 2
-### Heading 3
-#### Heading 4
-##### Heading 5
-###### Heading 6
+Art work [link text] https://www.flong.com/archive/projects/tables/index.html
+[An image of the artwork](with user interaction.png)
+[An image of the interaction](Free form creature when there is no user interactation .png)
 
-**Bold Text** or __Bold
-Text__
+1. Interactive Bar Table (2004) by Golan Levin and Zachary Lieberman uses dynamic, colorful digital organisms that respond to human touch on interactive surfaces. I am inspired by how simple shapes which depicts digital aquatic creatures in the terrarium exhibit naturalistic, playful behavior through real-time interaction. This helps creating a sense of social connection among users. This technique of reactive digital agents that move and cluster as user interacts with the screen is beneficial for my project as it is similar to the on-click/touch event. It combines visually engaging imagery with intuitive, tactile interactivity, fostering user participation and a shared communicative experience.
 
-*Italic Text* or _Italic Text_
+2. Using p5.js, the combination of event-driven programming (mousePressed(), touchStarted()) and continuous tracking of mouseX and mouseY enables digital creatures to respond fluidly to user interaction, mimicking the behavior in the artwork. The creatures move toward the cursor position, following and clustering around it, creating a playful and immersive effect. Additionally, time-based functions (millis()) manage state changes, such as creatures dispersing when untouched. This coding technique supports real-time, dynamic animation with simple vector math, making the interaction intuitive and visually engaging.
 
--Item 1
--Item 2
-    -Subitem 1
-    -Subitem 2
 
-1. First item
-2. Second item
-3. Third item.
 
-[link text](https://www.google.com)
 
-[An image of a cat](https://placekitten.com/200/300)
 
-I will call the 'draw()' function.
-
-function draw (
-    create canvas (400,400)
-)
 
